@@ -1,0 +1,1 @@
+*{box-sizing:border-box;margin:0;padding:2rem 5%}:root{--bg-color:#fff;--text-color:#2c3e50}body.dark{--bg-color:#282323;--text-color:#f5f6fa}body{background-color:var(--bg-color);color:var(--text-color);padding:20px;font-family:sans-serif;transition:background-color .3s,color .3s}h2{margin-bottom:1rem}
