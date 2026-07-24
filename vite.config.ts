@@ -1,9 +1,8 @@
+/// <reference types="vitest" />
 import { defineConfig } from 'vite';
 import { resolve } from 'path';
 
 export default defineConfig({
-  // Устанавливаем относительный базовый путь, чтобы пути к файлам 
-  // на GitHub Pages (где адрес имеет вид github.io/repo-name/) работали корректно.
   base: './',
   build: {
     rollupOptions: {
@@ -11,5 +10,9 @@ export default defineConfig({
         main: resolve(__dirname, 'index.html')
       }
     }
+  },
+  test: {
+    environment: 'jsdom', // Используем jsdom для эмуляции браузерного окружения
+    globals: true
   }
 });
