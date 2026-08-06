@@ -1,5 +1,7 @@
-// Импортируем стили
+// Импортируем стили и аккордеон
 import './style.css';
+import './accordion';
+
 
 // Находим чекбокс.
 // Используем generic <HTMLInputElement>, чтобы TS знал, что у элемента есть свойство 'checked'

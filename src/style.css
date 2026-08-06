@@ -28,3 +28,72 @@ body {
 h2 {
     margin-bottom: 1rem;
 }
+
+/* Стили для аккордеона */
+.accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+}
+
+.accordion-item {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    overflow: hidden;
+    padding: 0;
+}
+
+body.dark .accordion-item {
+    border-color: #555;
+}
+
+.accordion-toggle {
+    width: 100%;
+    text-align: left;
+    background: #f1f1f1;
+    color: #333;
+    border: none;
+    padding: 12px 16px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    outline: none;
+    transition: background-color 0.2s ease;
+}
+
+body.dark .accordion-toggle {
+    background: #3a3a3a;
+    color: #f5f6fa;
+}
+
+.accordion-toggle:hover {
+    background: #e1e1e1;
+}
+
+body.dark .accordion-toggle:hover {
+    background: #4a4a4a;
+}
+
+.accordion-content {
+    height: 0;
+    min-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: min-height 0.3s ease, opacity 0.3s ease, padding 0.3s ease;
+    padding: 0 16px;
+    background: #fafafa;
+    color: #333;
+}
+
+body.dark .accordion-content {
+    background: #2f2f2f;
+    color: #f5f6fa;
+}
+
+.accordion-content.active {
+    height: auto;
+    min-height: 200px;
+    opacity: 1;
+    padding: 16px;
+}
